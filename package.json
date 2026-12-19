@@ -1,0 +1,33 @@
+{
+  "name": "check-please",
+  "version": "1.0.0",
+  "description": "Check, Please! Every Hevy workout, served as a restaurant bill. An independent companion app for Hevy.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "test": "tsx --test test/*.test.ts",
+    "demo": "tsx scripts/demo.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "author": "Kip Leting",
+  "license": "MIT",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

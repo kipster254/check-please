@@ -1,0 +1,38 @@
+{
+  "id": "sample-0001",
+  "title": "Pull + Legs",
+  "description": "Early one before the property visit",
+  "start_time": "2026-12-18T23:12:00Z",
+  "end_time": "2026-12-19T00:21:00Z",
+  "exercises": [
+    { "index": 0, "title": "Leg Extension (Machine)", "exercise_template_id": "T-LEGEXT", "superset_id": null,
+      "sets": [
+        { "type": "warmup", "weight_kg": 60, "reps": 15 },
+        { "type": "normal", "weight_kg": 140, "reps": 12 },
+        { "type": "normal", "weight_kg": 150, "reps": 10 },
+        { "type": "normal", "weight_kg": 160, "reps": 8 },
+        { "type": "dropset", "weight_kg": 110, "reps": 14 } ] },
+    { "index": 1, "title": "Lat Pulldown - Close Grip (Cable)", "exercise_template_id": "T-LATCG", "superset_id": null,
+      "sets": [
+        { "type": "normal", "weight_kg": 170, "reps": 10 },
+        { "type": "normal", "weight_kg": 182, "reps": 8 },
+        { "type": "normal", "weight_kg": 186, "reps": 6, "rpe": 10 } ] },
+    { "index": 2, "title": "Seated Leg Curl (Machine)", "exercise_template_id": "T-LEGCURL", "superset_id": 1,
+      "sets": [
+        { "type": "normal", "weight_kg": 70, "reps": 12 },
+        { "type": "normal", "weight_kg": 70, "reps": 12 },
+        { "type": "normal", "weight_kg": 75, "reps": 10 } ] },
+    { "index": 3, "title": "Hammer Curl (Dumbbell)", "exercise_template_id": "T-HAMMER", "superset_id": 1,
+      "notes": "Left arm stronger today",
+      "sets": [
+        { "type": "normal", "weight_kg": 22.5, "reps": 12 },
+        { "type": "normal", "weight_kg": 25, "reps": 10 },
+        { "type": "failure", "weight_kg": 25, "reps": 9 } ] },
+    { "index": 4, "title": "Calf Raise (Machine)", "exercise_template_id": "T-CALF", "superset_id": null,
+      "sets": [
+        { "type": "normal", "weight_kg": 100, "reps": 20 },
+        { "type": "normal", "weight_kg": 100, "reps": 22 } ] },
+    { "index": 5, "title": "Plank", "exercise_template_id": "T-PLANK", "superset_id": null,
+      "sets": [ { "type": "normal", "duration_seconds": 75 }, { "type": "normal", "duration_seconds": 60 } ] }
+  ]
+}

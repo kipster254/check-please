@@ -1,0 +1,8 @@
+[
+  { "id": "T-LEGEXT", "title": "Leg Extension (Machine)", "primary_muscle_group": "quadriceps" },
+  { "id": "T-LATCG", "title": "Lat Pulldown - Close Grip (Cable)", "primary_muscle_group": "lats" },
+  { "id": "T-LEGCURL", "title": "Seated Leg Curl (Machine)", "primary_muscle_group": "hamstrings" },
+  { "id": "T-HAMMER", "title": "Hammer Curl (Dumbbell)", "primary_muscle_group": "biceps" },
+  { "id": "T-CALF", "title": "Calf Raise (Machine)", "primary_muscle_group": "calves" },
+  { "id": "T-PLANK", "title": "Plank", "primary_muscle_group": "abdominals" }
+]
