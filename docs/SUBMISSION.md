@@ -10,7 +10,7 @@ Connect your Hevy account once. Every workout you save is printed as a restauran
 **Why people come back:** a new bill after every workout, a loyalty card that fills up, and records that get stamped.
 
 **Live link:** https://check-please-production.up.railway.app
-**Repository:** https://github.com/kipster254/check-please (private until you make it public)
+**Repository:** https://github.com/kipster254/check-please
 
 **Testing instructions for judges:**
 1. Open the live link and press Connect with Hevy.
