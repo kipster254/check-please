@@ -23,7 +23,8 @@ header.top { display: flex; justify-content: space-between; align-items: center;
 .brand { font-family: "Courier Prime", monospace; font-weight: 700; font-size: 26px; color: #fff; text-decoration: none; }
 .brand span { color: var(--red); background: var(--paper); padding: 0 6px; margin-left: 4px; }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: start; margin-top: 36px; }
-@media (max-width: 820px) { .hero { grid-template-columns: 1fr; } }
+.hero.bill-layout { grid-template-columns: minmax(0, 480px) 1fr; }
+@media (max-width: 820px) { .hero, .hero.bill-layout { grid-template-columns: 1fr; } }
 h1 { font-family: "Courier Prime", monospace; font-size: 44px; line-height: 1.1; margin: 0 0 16px; }
 h2 { font-family: "Courier Prime", monospace; font-size: 26px; margin: 36px 0 12px; }
 p.lead { font-size: 20px; color: #e8e1d3; }
@@ -183,7 +184,7 @@ export function billPage(record: BillRecord, svg: string): string {
   const id = encodeURIComponent(record.workoutId);
   const fileDate = (record.workoutStart ?? "").slice(0, 10) || "workout";
   return layout(`${b.restaurant.name} · Check, Please!`, `
-<div class="hero" style="grid-template-columns: minmax(0, 480px) 1fr">
+<div class="hero bill-layout">
   <div class="receipt">${svg}</div>
   <div>
     <h2 style="margin-top:0">${esc(b.title)}</h2>
